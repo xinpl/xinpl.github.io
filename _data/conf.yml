@@ -9,6 +9,11 @@
 #  code:
 #  other:
 
+- title: "STR: Supervised Transcoder Replacement for Reducing Steering Side Effects"
+  conference: "<b>ICLR 2027</b>: International Conference on Learning Representations. (To Appear)"
+  authors: "<u>Haonan Yu</u>, <u>Junhao Liu</u>, <u>Zhenyu Yan</u>, <u>Haoran Lin</u>, Xin Zhang*"
+  other: '[<a href="https://arxiv.org/pdf/2609.32519">arXiv PDF</a>]'
+
 - title: "Abstract Interpretation with Error Bounds"
   conference: "<b>POPL 2027</b>: ACM SIGPLAN Symposium on Principles of Programming Languages. (To Appear)"
   authors: "<u>Yuanfeng Shi</u>, <u>Ziyue Jin</u>, Xin Zhang*"

@@ -9,6 +9,9 @@
 #          </ul>
 #          "
 
+- date: December 2026
+  content: New paper at ICLR'27 on reducing the side effects of model steering with supervised transcoder replacement.
+
 - date: November 2026
   content: New paper at POPL'27 on quantifying the errors of abstract interpretation.
 
