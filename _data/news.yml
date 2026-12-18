@@ -10,6 +10,9 @@
 #          "
 
 - date: December 2026
+  content: New paper at OOPSLA'27 on using LLMs to predict call stacks and guide directed greybox fuzzing.
+
+- date: December 2026
   content: New paper at ICLR'27 on reducing the side effects of model steering with supervised transcoder replacement.
 
 - date: November 2026
